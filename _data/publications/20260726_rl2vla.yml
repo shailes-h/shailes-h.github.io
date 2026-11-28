@@ -13,7 +13,7 @@ authors:
   - name: Qiao Gu
   - name: Guillaume Sartoretti
 venue:
-  - text: 'Under review'
+  - text: 'T-RL (Conditional)'
 media:
   type: video
   src: /images/publications/20260726_rl2vla.mp4
