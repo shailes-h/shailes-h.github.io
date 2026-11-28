@@ -19,6 +19,7 @@
       <h3 class="author__name">{{ author.name }}</h3>
       {% if author.pronouns %}<p class="author__pronouns">{{ author.pronouns }}</p>{% endif %}
       {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
+      {% if author.twitter %}<a href="https://twitter.com/{{ author.twitter }}" class="twitter-follow-button" data-show-count="false">Follow @{{ author.twitter }}</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>{% endif %}
     </div>
 
     <div class="author__urls-wrapper">
