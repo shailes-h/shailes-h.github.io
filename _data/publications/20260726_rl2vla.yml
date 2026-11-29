@@ -13,7 +13,7 @@ authors:
   - name: Qiao Gu
   - name: Guillaume Sartoretti
 venue:
-  - text: 'T-RL (Conditional)'
+  - text: 'IEEE T-RL <span style="font-size: 0.85em; color: #888;">(Conditional)</span>'
 media:
   type: video
   src: /images/publications/20260726_rl2vla.mp4
