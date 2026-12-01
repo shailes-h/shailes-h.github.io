@@ -123,9 +123,26 @@ My research aims to develop foundation models that enable general-purpose robot 
     <ul class="resume-entry__details">
       <li><a href="https://www.ieee-ras.org/publications/ra-l/">IEEE Robotics and Automation Letters (RA-L)</a></li>
       <li><a href="https://www.ieee-ras.org/publications/icra/">IEEE ICRA 2027</a></li>
+      <li>AAAI 2026</li>
       <li>Compositional &amp; SimBench2Real Workshops @ CoRL 2026</li>
       <li><a href="https://embodied-nesy.github.io/">ReS AI Workshop @ IROS 2026</a></li>
       <li><a href="https://semrob.github.io/">SemRob Workshop @ RSS 2025</a></li>
+    </ul>
+  </li>
+</ul>
+
+## 🎤 Demos &amp; Talks {#talks}
+<ul class="resume-section">
+  <li class="resume-entry">
+    <p class="resume-entry__heading"><strong>Live Demo @ CoRL 2026</strong>, Austin, USA (Nov 2026)</p>
+    <ul class="resume-entry__details">
+      <li>Technical Lead, with BitRobot: led the exhibit-hall demo of <em>RoboColosseum: Evaluating Physical Intelligence at Scale In-The-Wild</em>.</li>
+    </ul>
+  </li>
+  <li class="resume-entry">
+    <p class="resume-entry__heading"><strong>Research Talk @ MARMoT Lab, NUS</strong>, Singapore (Dec 2025)</p>
+    <ul class="resume-entry__details">
+      <li>Presented early ideas behind <em>RL^2-VLA</em>: composing lightweight RL policies with pretrained VLAs for adaptive test-time steering.</li>
     </ul>
   </li>
 </ul>
@@ -144,7 +161,7 @@ My research aims to develop foundation models that enable general-purpose robot 
       <p class="education-entry__line"><em>Bachelor of Technology in Electrical Engineering (Minor in Embedded Systems)</em></p>
       <ul class="education-entry__details">
         <li><strong>Relevant Coursework:</strong> Data Structures &amp; Algorithms, Probability &amp; Statistics, Modern Control, Embedded System Design.</li>
-        <li><strong>MOOCs:</strong> <a href="https://www.coursera.org/account/accomplishments/specialization/54MEBCC9P4RN">Reinforcement Learning Specialization</a> (University of Alberta / AMII, Coursera).</li>
+        <li><strong>MOOCs:</strong> <a href="https://www.coursera.org/account/accomplishments/specialization/54MEBCC9P4RN">Reinforcement Learning Specialization</a> (University of Alberta / AMII, Coursera); Stanford AA274A: Principles of Robot Autonomy; Stanford CS231N: Deep Learning for Computer Vision.</li>
       </ul>
     </div>
   </article>

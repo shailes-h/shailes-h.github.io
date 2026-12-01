@@ -10,7 +10,8 @@ authors:
   - name: Jiafei Duan
   - name: Ranjay Krishna
 venue:
-  - text: 'Under review'
+  - text: 'Under review at ICRA 2027'
+  - text: 'Pretrain to Adapt Workshop @ CoRL 2026'
 media:
   type: video
   src: /images/publications/20260923_gam.mp4
