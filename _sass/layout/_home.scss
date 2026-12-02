@@ -238,6 +238,44 @@
   margin: 0.35rem 0 0;
 }
 
+.page__content .industry-entry__roles {
+  margin: 0.35rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.page__content ul.industry-entry__roles > li.industry-entry__role {
+  position: relative;
+  margin: 0;
+  padding-left: 20px;
+}
+
+.page__content ul.industry-entry__roles > li.industry-entry__role + li.industry-entry__role {
+  margin-top: 12px;
+}
+
+.page__content ul.industry-entry__roles > li.industry-entry__role::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 9px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--global-text-color-light);
+}
+
+.page__content ul.industry-entry__roles > li.industry-entry__role:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 5px;
+  top: 22px;
+  bottom: -8px;
+  width: 1px;
+  background: var(--global-text-color-light);
+  opacity: 0.4;
+}
+
 .home-news__list {
   position: relative;
   margin: 0;

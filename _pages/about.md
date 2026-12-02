@@ -50,20 +50,17 @@ My research aims to develop foundation models that enable general-purpose robot 
       </div>
     </div>
     <div class="industry-entry__body">
-      <h3 class="industry-entry__title"><a href="https://magiclab-nus.github.io/">MAGIC Lab, National University of Singapore (NUS)</a></h3>
-      <p class="industry-entry__line"><em>Research Assistant, under Prof <a href="https://jiafei1224.github.io/">Jiafei Duan</a><span class="industry-entry__date">Jul 2026 - Present</span></em></p>
-    </div>
-  </article>
-
-  <article class="industry-entry">
-    <div class="industry-entry__media">
-      <div class="industry-entry__media-frame">
-        <img class="industry-entry__logo" src="{{ '/images/logos/nus.svg' | relative_url }}" alt="National University of Singapore logo">
-      </div>
-    </div>
-    <div class="industry-entry__body">
-      <h3 class="industry-entry__title"><a href="https://www.marmotlab.org/index.html">MARMoT Lab, National University of Singapore (NUS)</a></h3>
-      <p class="industry-entry__line"><em>Research Intern &rarr; Research Assistant, under Prof <a href="https://www.marmotlab.org/bio.html">Guillaume Sartoretti</a><span class="industry-entry__date">Jun 2025 - Jul 2026</span></em></p>
+      <h3 class="industry-entry__title">National University of Singapore (NUS)</h3>
+      <ul class="industry-entry__roles">
+        <li class="industry-entry__role">
+          <p class="industry-entry__line"><a href="https://magiclab-nus.github.io/">MAGIC Lab</a></p>
+          <p class="industry-entry__line"><em>Research Assistant, under Prof <a href="https://jiafei1224.github.io/">Jiafei Duan</a><span class="industry-entry__date">Jul 2026 - Present</span></em></p>
+        </li>
+        <li class="industry-entry__role">
+          <p class="industry-entry__line"><a href="https://www.marmotlab.org/index.html">MARMoT Lab</a></p>
+          <p class="industry-entry__line"><em>Research Intern &rarr; Research Assistant, under Prof <a href="https://www.marmotlab.org/bio.html">Guillaume Sartoretti</a><span class="industry-entry__date">Jun 2025 - Jul 2026</span></em></p>
+        </li>
+      </ul>
     </div>
   </article>
 
