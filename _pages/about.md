@@ -19,7 +19,9 @@ My research aims to develop foundation models that enable general-purpose robot 
 
 ## 🔥 News {#news}
 <ul class="home-news__list" id="news-list" data-collapsible-list data-initial-limit="5" data-expand-label="Expand news" data-collapse-label="Collapse news">
+  <li><strong>[2026/11]</strong> Our work <em>GAM</em> has been accepted to the Pretrain to Adapt Workshop @ CoRL 2026.</li>
   <li><strong>[2026/11]</strong> Stepping up real-world evals: we released <em>RoboColosseum</em>, check it out <a href="https://arxiv.org/pdf/2611.02497">here</a>.</li>
+  <li><strong>[2026/10]</strong> Our work <em>RL^2-VLA</em> has been conditionally accepted to IEEE T-RL.</li>
   <li><strong>[2026/09]</strong> Our work <em>GAM</em> is out, check it out <a href="https://x.com/Shailes_h_/status/2102587348127219975">here</a>.</li>
   <li><strong>[2026/09]</strong> Our work <em>LIT</em> is out, check it out <a href="https://x.com/Shailes_h_/status/2099105070403248387?s=20">here</a>.</li>
   <li><strong>[2026/07]</strong> Joined the <a href="https://magiclab-nus.github.io/">MAGIC Lab</a>, NUS as a Research Assistant, working with <a href="https://jiafei1224.github.io/">Prof Jiafei Duan</a>.</li>
