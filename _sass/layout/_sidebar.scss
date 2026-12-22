@@ -107,13 +107,7 @@
     width: 100%;
     height: auto;
     object-fit: contain;
-    background: #fff;
     border-radius: 8px;
-
-    @include breakpoint($large) {
-      padding: 8px;
-      border: 1px solid var(--global-border-color);
-    }
   }
 }
 
