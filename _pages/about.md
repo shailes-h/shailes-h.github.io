@@ -174,6 +174,6 @@ My research aims to develop foundation models that enable general-purpose robot 
 - **3rd Position**: Robowars (BattleBots) at Concetto 2022 (Hosted by IIT, Dhanbad)
 
 ## 🎲 Misc {#misc}
-- **Sports:** Badminton, Tennis (beginner)
+- **Sports:** Badminton, Tennis
 - **Art:** I draw sometimes, check it out [here](/art/)
 - **Fun projects:** [CNC Plotter](https://youtu.be/TETPuLBlouc?si=-9-TKG7gNuu2yfOl), [Lunar Scout](https://github.com/shailes-h/Lunar_Scout)
